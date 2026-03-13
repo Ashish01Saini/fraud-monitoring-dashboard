@@ -1,0 +1,711 @@
+order_id,risk_score,risk_band,top_risk_reasons,recommended_action,total_loss_exposure,evidence_net_amount,evidence_fail_before_success,evidence_user_rto_rate,evidence_device_shared,evidence_payment_failure_rate
+O000003524,100.0,High,"Payment failure depth, Shared device, High historical RTO",Manual verification + customer call,10945.26,10945.26,2,0.5,1,0.6
+O000000060,93.26,High,"Payment failure depth, High order value, High historical RTO",Manual verification + customer call,0.0,26505.57,2,0.3333333333333333,0,0.5
+O000002115,87.64,High,"Payment failure depth, High historical RTO, Frequent payment failures",Manual verification + customer call,10125.13,10125.13,2,0.4,0,0.4444444444444444
+O000001963,86.52,High,"Payment failure depth, High order value, High historical RTO",Manual verification + customer call,0.0,25008.43,2,0.3333333333333333,0,0.4
+O000004461,83.15,High,"Payment failure depth, High historical RTO, Frequent payment failures",Payment re-verification,3399.9,3399.9,3,1.0,0,0.75
+O000000357,82.02,High,"Payment failure depth, High historical RTO, Frequent payment failures",Payment re-verification,246.95,246.95,2,0.5,0,0.8181818181818182
+O000002618,80.9,High,"Payment failure depth, Shared device, Frequent payment failures",Payment re-verification,1862.6,2112.96,2,0.0,1,0.5
+O000001664,78.65,High,"Payment failure depth, High order value, Frequent payment failures",Payment re-verification,0.0,22278.02,2,0.0,0,0.6666666666666666
+O000001913,77.53,High,"High order value, Shared device, Frequent payment failures",Payment re-verification,0.0,24224.92,1,0.0,1,0.5
+O000003275,76.4,High,"Shared device, High historical RTO, Frequent payment failures",Payment re-verification,0.0,11787.93,1,0.5,1,0.6
+O000002574,76.4,High,"Payment failure depth, High order value, Frequent payment failures",Payment re-verification,0.0,21767.94,2,0.0,0,0.42857142857142855
+O000000513,75.28,High,"Payment failure depth, Frequent payment failures, Late night activity",Payment re-verification,7713.02,8539.4,3,0.0,0,0.42857142857142855
+O000001193,74.16,High,High order value,Payment re-verification,24187.12,27006.82,1,0.0,0,0.0
+O000000363,74.16,High,"High order value, Frequent payment failures, Late night activity",Payment re-verification,37905.55,47998.94,1,0.0,0,0.5714285714285714
+O000004619,74.16,High,"Payment failure depth, High historical RTO, Frequent payment failures",Payment re-verification,2372.82,2372.82,2,0.4,0,0.4444444444444444
+O000001025,73.03,High,"Payment failure depth, High order value, Frequent payment failures",Payment re-verification,0.0,31271.7,2,0.0,0,0.4
+O000001071,73.03,High,"Payment failure depth, High order value, Frequent payment failures",Payment re-verification,0.0,22755.48,2,0.0,0,0.6666666666666666
+O000004531,73.03,High,"Payment failure depth, High order value, Frequent payment failures",Payment re-verification,0.0,24087.05,2,0.0,0,0.6666666666666666
+O000003873,71.91,High,"Payment failure depth, High historical RTO, Frequent payment failures",Payment re-verification,3962.2,3962.2,2,0.5,0,0.6
+O000003405,71.91,High,"High historical RTO, Frequent payment failures",Payment re-verification,17257.9,17257.9,1,0.5,0,0.3333333333333333
+O000000023,70.79,High,"High historical RTO, Frequent payment failures, Late night activity",Payment re-verification,1332.85,1332.85,1,1.0,0,0.3333333333333333
+O000001559,70.79,High,"Payment failure depth, High historical RTO, Frequent payment failures",Payment re-verification,235.13,235.13,2,0.3333333333333333,0,0.8
+O000001236,70.79,High,"Payment failure depth, High historical RTO, Frequent payment failures",Payment re-verification,6128.41,6128.41,2,0.3333333333333333,0,0.4
+O000001063,70.79,High,"Shared device, High historical RTO, Late night activity",Payment re-verification,1031.94,1031.94,0,0.5,1,0.0
+O000004057,70.79,High,"Shared device, High historical RTO, Late night activity",Payment re-verification,1084.68,1084.68,0,1.0,1,0.0
+O000004594,69.66,High,"Shared device, Frequent payment failures, Late night activity",Soft review / Monitoring,0.0,5620.1,1,0.0,1,0.5
+O000001215,69.66,High,"Shared device, High historical RTO",Soft review / Monitoring,502.63,502.63,0,0.5,1,0.0
+O000001997,68.54,High,"Payment failure depth, Frequent payment failures, Late night activity",Soft review / Monitoring,9514.16,9549.63,3,0.0,0,0.75
+O000003518,68.54,High,"Payment failure depth, Frequent payment failures, Late night activity",Soft review / Monitoring,926.97,1049.59,3,0.0,0,0.7
+O000004018,68.54,High,"Shared device, Frequent payment failures, Late night activity",Soft review / Monitoring,8257.08,9545.37,0,0.0,1,0.4
+O000004018,68.54,High,"Shared device, Frequent payment failures, Late night activity",Soft review / Monitoring,8257.08,9545.37,0,0.0,1,0.4
+O000001604,68.54,High,"Payment failure depth, Frequent payment failures, Late night activity",Soft review / Monitoring,550.73,550.73,2,0.2,0,0.5
+O000001717,68.54,High,"Payment failure depth, High order value, High historical RTO",Soft review / Monitoring,0.0,25022.91,2,0.3333333333333333,0,0.4
+O000002494,68.54,High,"Shared device, Frequent payment failures",Soft review / Monitoring,0.0,18160.16,1,0.0,1,0.4
+O000000554,67.42,High,"High order value, High historical RTO",Soft review / Monitoring,31303.08,31303.08,0,0.5,0,0.0
+O000000072,67.42,High,"High order value, Frequent payment failures, Late night activity",Soft review / Monitoring,0.0,22225.67,1,0.0,0,0.3333333333333333
+O000003925,67.42,High,"Payment failure depth, High order value, Frequent payment failures",Soft review / Monitoring,0.0,23824.58,2,0.0,0,0.6
+O000004194,67.42,High,"High order value, Frequent payment failures, Late night activity",Soft review / Monitoring,0.0,54400.27,1,0.0,0,0.5
+O000002330,67.42,High,"High order value, High historical RTO",Soft review / Monitoring,20261.08,20261.08,0,1.0,0,0.0
+O000000130,66.29,High,"Payment failure depth, High order value, Frequent payment failures",Soft review / Monitoring,0.0,19399.43,7,0.0,0,0.7916666666666666
+O000001402,66.29,High,"High order value, Frequent payment failures, Late night activity",Soft review / Monitoring,0.0,32554.97,0,0.0,0,0.42857142857142855
+O000001964,66.29,High,"Shared device, Late night activity",Soft review / Monitoring,0.0,2272.99,0,0.0,1,0.0
+O000001117,66.29,High,"Payment failure depth, High order value, Frequent payment failures",Soft review / Monitoring,0.0,24018.46,2,0.0,0,0.4
+O000000595,66.29,High,"Payment failure depth, High order value, Frequent payment failures",Soft review / Monitoring,0.0,21917.01,2,0.0,0,0.5
+O000004554,66.29,High,"High order value, Shared device, Late night activity",Soft review / Monitoring,0.0,23442.3,0,0.0,1,0.0
+O000001424,66.29,High,"High historical RTO, Frequent payment failures, Late night activity",Soft review / Monitoring,9545.49,9545.49,1,0.3333333333333333,0,0.7272727272727273
+O000004443,66.29,High,"Payment failure depth, High order value, Frequent payment failures",Soft review / Monitoring,0.0,19846.14,2,0.0,0,0.6666666666666666
+O000001645,66.29,High,"Payment failure depth, High order value, Frequent payment failures",Soft review / Monitoring,0.0,33465.62,2,0.0,0,0.6666666666666666
+O000000021,65.17,High,"Payment failure depth, High historical RTO, Frequent payment failures",Soft review / Monitoring,0.0,5497.89,2,0.5,0,0.8461538461538461
+O000002041,65.17,High,"Payment failure depth, High historical RTO, Frequent payment failures",Soft review / Monitoring,2640.3,2640.3,5,0.3333333333333333,0,0.7857142857142857
+O000000557,65.17,High,"Payment failure depth, High historical RTO, Frequent payment failures",Soft review / Monitoring,0.0,198.52,7,0.3333333333333333,0,0.8
+O000001657,65.17,High,"High historical RTO, Frequent payment failures",Soft review / Monitoring,709.38,709.38,1,1.0,0,0.5
+O000000405,65.17,High,"Payment failure depth, High historical RTO, Frequent payment failures",Soft review / Monitoring,0.0,515.95,6,0.3333333333333333,0,0.8
+O000003104,65.17,High,"Payment failure depth, High historical RTO, Frequent payment failures",Soft review / Monitoring,166.78,166.78,2,0.5,0,0.5
+O000000948,65.17,High,"High historical RTO, Frequent payment failures",Soft review / Monitoring,4071.46,4071.46,1,0.5,0,0.3333333333333333
+O000000321,65.17,High,"Payment failure depth, High historical RTO, Frequent payment failures",Soft review / Monitoring,0.0,2670.78,2,0.3333333333333333,0,0.625
+O000000256,65.17,High,"High historical RTO, Frequent payment failures",Soft review / Monitoring,6281.35,6281.35,1,0.5,0,0.3333333333333333
+O000004058,65.17,High,"High order value, High historical RTO, Frequent payment failures",Soft review / Monitoring,0.0,19125.52,0,0.4,0,0.4444444444444444
+O000004225,64.04,High,"Shared device, High historical RTO, Late night activity",Soft review / Monitoring,907.24,907.24,0,1.0,1,0.0
+O000000188,64.04,High,"Frequent payment failures, Late night activity",Soft review / Monitoring,2103.05,2511.65,1,0.0,0,0.4
+O000003194,64.04,High,"Payment failure depth, Frequent payment failures, Late night activity",Soft review / Monitoring,2311.21,2649.37,2,0.0,0,0.5714285714285714
+O000001059,64.04,High,"High historical RTO, Frequent payment failures, Late night activity",Soft review / Monitoring,3655.06,3655.06,0,0.5,0,0.3333333333333333
+O000000814,64.04,High,"Shared device, High historical RTO, Late night activity",Soft review / Monitoring,7881.05,7881.05,0,0.3333333333333333,1,0.0
+O000001154,64.04,High,"Payment failure depth, Shared device, Frequent payment failures",Soft review / Monitoring,0.0,6783.06,2,0.0,1,0.3333333333333333
+O000001343,64.04,High,"Payment failure depth, Frequent payment failures, Late night activity",Soft review / Monitoring,3559.17,3559.17,2,0.25,0,0.3333333333333333
+O000001134,64.04,High,"Shared device, Frequent payment failures",Soft review / Monitoring,0.0,2219.11,1,0.0,1,0.6
+O000003677,64.04,High,"Shared device, Frequent payment failures",Soft review / Monitoring,0.0,4067.89,1,0.0,1,0.5
+O000002891,64.04,High,"Shared device, High historical RTO, Late night activity",Soft review / Monitoring,0.0,10957.71,0,0.5,1,0.0
+O000002736,62.92,High,"Payment failure depth, Frequent payment failures",Soft review / Monitoring,1515.04,1745.88,2,0.0,0,0.6666666666666666
+O000002912,62.92,High,"High order value, High historical RTO",Soft review / Monitoring,0.0,26234.41,0,0.5,0,0.0
+O000003572,62.92,High,"Shared device, Frequent payment failures",Soft review / Monitoring,0.0,2524.21,0,0.0,1,0.3333333333333333
+O000000739,62.92,High,"Shared device, Frequent payment failures",Soft review / Monitoring,0.0,8699.24,0,0.0,1,0.3333333333333333
+O000002605,62.92,High,"Shared device, Frequent payment failures, Late night activity",Soft review / Monitoring,0.0,741.55,1,0.0,1,0.5
+O000003548,62.92,High,"Payment failure depth, Frequent payment failures",Soft review / Monitoring,13631.56,14798.74,2,0.0,0,0.6666666666666666
+O000000485,62.92,High,"High order value, High historical RTO",Soft review / Monitoring,24491.78,24491.78,0,1.0,0,0.0
+O000002153,62.92,High,"Payment failure depth, Frequent payment failures",Soft review / Monitoring,3821.59,4522.52,2,0.0,0,0.4
+O000000600,62.92,High,"Payment failure depth, Frequent payment failures",Soft review / Monitoring,240.86,251.62,4,0.0,0,0.5714285714285714
+O000001123,62.92,High,"Payment failure depth, Shared device",Soft review / Monitoring,8132.1,9264.48,2,0.14285714285714285,1,0.3
+O000002355,61.8,High,"High order value, Frequent payment failures",Soft review / Monitoring,0.0,21088.33,0,0.0,0,0.4
+O000000089,61.8,High,"High order value, Frequent payment failures",Soft review / Monitoring,0.0,33322.57,1,0.0,0,0.4
+O000002355,61.8,High,"High order value, Frequent payment failures",Soft review / Monitoring,0.0,21088.33,0,0.0,0,0.4
+O000001419,61.8,High,"High order value, Frequent payment failures",Soft review / Monitoring,0.0,23463.13,1,0.0,0,0.5
+O000000887,61.8,High,"High historical RTO, Frequent payment failures",Soft review / Monitoring,0.0,4379.23,1,0.5,0,0.3333333333333333
+O000004563,61.8,High,"Payment failure depth, High order value, Frequent payment failures",Soft review / Monitoring,0.0,24901.28,3,0.0,0,0.7142857142857143
+O000002302,61.8,High,"Shared device, Frequent payment failures, Late night activity",Soft review / Monitoring,0.0,3635.84,0,0.0,1,0.5
+O000002872,61.8,High,"High order value, Frequent payment failures",Soft review / Monitoring,0.0,27132.13,1,0.0,0,0.3333333333333333
+O000004516,60.67,High,"Payment failure depth, High order value, Frequent payment failures",Soft review / Monitoring,0.0,21583.2,2,0.0,0,0.5
+O000000290,60.67,High,"High order value, Frequent payment failures",Soft review / Monitoring,0.0,22212.56,0,0.0,0,0.3333333333333333
+O000003996,60.67,High,"High order value, Frequent payment failures, Late night activity",Soft review / Monitoring,0.0,21091.44,1,0.0,0,0.5
+O000002239,60.67,High,"Payment failure depth, High order value, Late night activity",Soft review / Monitoring,0.0,21950.87,2,0.0,0,0.0
+O000000158,59.55,High,"High order value, Shared device",Monitor,0.0,25721.86,0,0.0,1,0.0
+O000002634,59.55,High,"High order value, Frequent payment failures",Monitor,0.0,29788.38,1,0.0,0,0.42857142857142855
+O000003457,59.55,High,"High order value, Shared device, Late night activity",Monitor,0.0,20916.4,0,0.0,1,0.0
+O000004263,59.55,High,"High historical RTO, Late night activity",Monitor,1783.82,1783.82,0,1.0,0,0.0
+O000000232,59.55,High,"Payment failure depth, High historical RTO, Frequent payment failures",Monitor,0.0,9350.58,4,0.6666666666666666,0,0.5714285714285714
+O000001505,59.55,High,"Payment failure depth, High historical RTO, Frequent payment failures",Monitor,0.0,13778.89,4,0.3333333333333333,0,0.7857142857142857
+O000001872,59.55,High,"High order value, Frequent payment failures",Monitor,0.0,48522.55,0,0.0,0,0.3076923076923077
+O000001967,59.55,High,"High historical RTO, Frequent payment failures, Late night activity",Monitor,282.22,282.22,1,0.3333333333333333,0,0.625
+O000000344,59.55,High,"Payment failure depth, High historical RTO, Frequent payment failures",Monitor,0.0,170.74,2,0.3333333333333333,0,0.4
+O000002228,59.55,High,"High order value, Late night activity",Monitor,0.0,24275.38,0,0.0,0,0.16666666666666666
+O000000573,59.55,High,"High historical RTO, Frequent payment failures, Late night activity",Monitor,9343.62,9343.62,1,0.5,0,0.3333333333333333
+O000000750,59.55,High,"Shared device, High historical RTO, Late night activity",Monitor,0.0,1552.32,0,0.3333333333333333,1,0.0
+O000000044,59.55,High,"Payment failure depth, High historical RTO, Frequent payment failures",Monitor,0.0,313.45,4,0.5,0,0.8461538461538461
+O000000034,58.43,High,"Payment failure depth, Frequent payment failures, Late night activity",Monitor,0.0,4678.26,2,0.0,0,0.5
+O000002487,58.43,High,"Payment failure depth, Frequent payment failures, Late night activity",Monitor,0.0,1664.24,2,0.0,0,0.6
+O000000180,58.43,High,"Shared device, High historical RTO, Late night activity",Monitor,0.0,17206.07,0,1.0,1,0.0
+O000000177,58.43,High,Frequent payment failures,Monitor,802.8,890.59,1,0.0,0,0.3333333333333333
+O000000227,58.43,High,"High historical RTO, Frequent payment failures",Monitor,3334.51,3334.51,0,0.5,0,0.3333333333333333
+O000000090,58.43,High,"Shared device, High historical RTO",Monitor,1465.58,1465.58,0,0.5,1,0.0
+O000000446,58.43,High,"Shared device, High historical RTO",Monitor,0.0,9904.94,0,0.3333333333333333,1,0.0
+O000003901,58.43,High,"Payment failure depth, Frequent payment failures, Late night activity",Monitor,0.0,597.44,2,0.0,0,0.6666666666666666
+O000003002,58.43,High,"Payment failure depth, Frequent payment failures, Late night activity",Monitor,0.0,5496.42,2,0.0,0,0.6666666666666666
+O000000591,58.43,High,"Payment failure depth, Frequent payment failures, Late night activity",Monitor,0.0,2008.26,4,0.0,0,0.8
+O000000528,58.43,High,"Payment failure depth, Frequent payment failures, Late night activity",Monitor,0.0,1606.96,2,0.0,0,0.5
+O000004335,57.3,High,"Frequent payment failures, Late night activity",Monitor,5133.2,6098.99,1,0.0,0,0.5
+O000003633,57.3,High,"High order value, Frequent payment failures",Monitor,0.0,44014.12,1,0.0,0,0.3333333333333333
+O000001855,57.3,High,"Frequent payment failures, Late night activity",Monitor,4073.58,4409.18,1,0.0,0,0.5
+O000001144,57.3,High,"Shared device, Late night activity",Monitor,0.0,1952.08,0,0.0,1,0.0
+O000002820,57.3,High,"Shared device, Frequent payment failures",Monitor,0.0,7073.99,1,0.0,1,0.5
+O000001073,57.3,High,High order value,Monitor,0.0,55761.97,1,0.0,0,0.25
+O000003819,57.3,High,"Payment failure depth, High order value",Monitor,0.0,25034.88,2,0.0,0,0.3
+O000002372,57.3,High,"Payment failure depth, Frequent payment failures, Late night activity",Monitor,5854.25,6288.91,2,0.0,0,0.5
+O000002076,57.3,High,"Frequent payment failures, Late night activity",Monitor,11493.04,13971.33,1,0.0,0,0.5
+O000000977,57.3,High,"Payment failure depth, Frequent payment failures, Late night activity",Monitor,2479.26,2873.73,3,0.0,0,0.5714285714285714
+O000000749,57.3,High,"Frequent payment failures, Late night activity",Monitor,2963.66,3571.17,0,0.0,0,0.3333333333333333
+O000004025,57.3,High,"Payment failure depth, Shared device, Frequent payment failures",Monitor,0.0,12712.31,2,0.0,1,0.6
+O000004548,57.3,High,High order value,Monitor,0.0,23044.61,1,0.0,0,0.0
+O000004132,56.18,High,"High order value, High historical RTO",Monitor,25351.35,25351.35,0,1.0,0,0.0
+O000001400,56.18,High,Shared device,Monitor,3958.96,4166.87,0,0.0,1,0.0
+O000001580,56.18,High,"Shared device, Frequent payment failures",Monitor,0.0,1246.93,0,0.0,1,0.5
+O000002973,56.18,High,High order value,Monitor,0.0,23439.89,0,0.0,0,0.0
+O000001427,56.18,High,"High order value, High historical RTO",Monitor,23659.74,23659.74,0,0.5,0,0.0
+O000001356,56.18,High,"High order value, Frequent payment failures, Late night activity",Monitor,0.0,42352.94,1,0.0,0,0.3333333333333333
+O000004248,56.18,High,"High order value, Frequent payment failures, Late night activity",Monitor,0.0,108000.36,1,0.0,0,0.3333333333333333
+O000001138,56.18,High,"High order value, High historical RTO",Monitor,26142.02,26142.02,0,0.3333333333333333,0,0.25
+O000000394,56.18,High,"High historical RTO, Frequent payment failures, Late night activity",Monitor,0.0,14913.35,0,0.4,0,0.4444444444444444
+O000000903,55.06,High,"High order value, Frequent payment failures",Monitor,0.0,22211.01,1,0.0,0,0.3333333333333333
+O000002909,55.06,High,"High order value, Late night activity",Monitor,0.0,32630.97,0,0.0,0,0.0
+O000002583,55.06,High,"High order value, Frequent payment failures, Late night activity",Monitor,0.0,78605.2,0,0.0,0,0.4
+O000003690,55.06,High,"High order value, Frequent payment failures",Monitor,0.0,23854.11,1,0.0,0,0.5
+O000000071,55.06,High,"High historical RTO, Frequent payment failures",Monitor,0.0,2434.97,1,0.5,0,0.3333333333333333
+O000003369,55.06,High,"Payment failure depth, High order value",Monitor,0.0,22211.01,2,0.0,0,0.0
+O000002136,55.06,High,"High order value, Frequent payment failures",Monitor,0.0,23237.63,0,0.0,0,0.5
+O000003200,55.06,High,"High order value, Frequent payment failures",Monitor,0.0,26906.15,1,0.0,0,0.5
+O000002707,55.06,High,"High order value, Frequent payment failures",Monitor,0.0,18988.41,1,0.0,0,0.4
+O000002833,55.06,High,"High order value, Frequent payment failures, Late night activity",Monitor,0.0,23223.71,0,0.0,0,0.5
+O000000665,55.06,High,"Payment failure depth, High historical RTO, Frequent payment failures",Monitor,350.14,462.24,5,0.5,0,0.8181818181818182
+O000003053,55.06,High,"High order value, Frequent payment failures",Monitor,0.0,22938.74,1,0.0,0,0.5
+O000001034,55.06,High,"High order value, Frequent payment failures",Monitor,0.0,20584.34,1,0.0,0,0.5
+O000001785,53.93,High,"Payment failure depth, High historical RTO, Frequent payment failures",Monitor,0.0,9437.7,2,0.5,0,0.5
+O000004110,53.93,High,"High historical RTO, Late night activity",Monitor,568.85,568.85,0,1.0,0,0.0
+O000003703,53.93,High,"Payment failure depth, High historical RTO, Frequent payment failures",Monitor,0.0,8318.13,2,0.3333333333333333,0,0.8
+O000003808,53.93,High,High order value,Monitor,0.0,41051.82,0,0.0,0,0.25
+O000003137,53.93,High,"High historical RTO, Frequent payment failures, Late night activity",Monitor,0.0,7092.33,1,0.5,0,0.3333333333333333
+O000002970,53.93,High,"High order value, Frequent payment failures, Late night activity",Monitor,0.0,23515.3,0,0.0,0,0.3333333333333333
+O000001842,53.93,High,"High historical RTO, Frequent payment failures, Late night activity",Monitor,0.0,2571.2,1,0.5,0,0.3333333333333333
+O000001786,53.93,High,High historical RTO,Monitor,501.38,501.38,0,0.5,0,0.0
+O000002386,53.93,High,"High historical RTO, Frequent payment failures",Monitor,10505.72,10505.72,0,0.5,0,0.3333333333333333
+O000000728,53.93,High,"Payment failure depth, High historical RTO, Frequent payment failures",Monitor,0.0,597.64,2,0.3333333333333333,0,0.4
+O000003031,53.93,High,"High historical RTO, Frequent payment failures, Late night activity",Monitor,0.0,6173.72,1,0.5,0,0.6
+O000000916,53.93,High,"High historical RTO, Frequent payment failures, Late night activity",Monitor,0.0,1118.3,1,0.5,0,0.3333333333333333
+O000002120,53.93,High,"Payment failure depth, High historical RTO, Frequent payment failures",Monitor,0.0,2911.77,2,0.5,0,0.8181818181818182
+O000001011,53.93,High,"High historical RTO, Frequent payment failures, Late night activity",Monitor,0.0,3108.8,1,0.5,0,0.3333333333333333
+O000002753,53.93,High,"Payment failure depth, High historical RTO, Frequent payment failures",Monitor,0.0,509.66,5,0.3333333333333333,0,0.7272727272727273
+O000002752,53.93,High,"High historical RTO, Frequent payment failures",Monitor,1524.79,1524.79,0,0.5,0,0.3333333333333333
+O000004107,53.93,High,"Payment failure depth, High historical RTO, Frequent payment failures",Monitor,0.0,8100.28,2,0.3333333333333333,0,0.5
+O000003037,53.93,High,"High order value, Frequent payment failures",Monitor,22122.66,22828.59,0,0.0,0,0.3333333333333333
+O000001293,52.81,High,"Payment failure depth, Frequent payment failures",Monitor,0.0,461.11,2,0.0,0,0.6666666666666666
+O000000051,52.81,High,"Payment failure depth, Frequent payment failures",Monitor,0.0,2199.51,2,0.0,0,0.6666666666666666
+O000002149,52.81,High,"High historical RTO, Late night activity",Monitor,4330.84,4330.84,0,0.5,0,0.0
+O000000771,52.81,High,"High historical RTO, Late night activity",Monitor,765.33,765.33,0,1.0,0,0.0
+O000004227,52.81,High,"Frequent payment failures, Late night activity",Monitor,8456.09,10403.29,1,0.0,0,0.3333333333333333
+O000000293,52.81,High,"High historical RTO, Late night activity",Monitor,1942.51,1942.51,0,0.3333333333333333,0,0.0
+O000002479,52.81,High,"High historical RTO, Late night activity",Monitor,2403.67,2403.67,0,0.5,0,0.0
+O000001456,52.81,High,"Payment failure depth, Frequent payment failures",Monitor,5286.68,5286.68,3,0.2,0,0.5454545454545454
+O000001526,52.81,High,"High historical RTO, Frequent payment failures, Late night activity",Monitor,1428.39,1428.39,0,0.3333333333333333,0,0.5
+O000001368,52.81,High,"Payment failure depth, Frequent payment failures",Monitor,0.0,2254.33,2,0.0,0,0.5
+O000002945,52.81,High,"High historical RTO, Late night activity",Monitor,7939.21,7939.21,0,1.0,0,0.0
+O000000726,52.81,High,"High historical RTO, Frequent payment failures, Late night activity",Monitor,1681.99,1681.99,0,0.5,0,0.3333333333333333
+O000000287,52.81,High,"Payment failure depth, Frequent payment failures",Monitor,0.0,5040.65,2,0.0,0,0.5714285714285714
+O000003150,51.69,High,"Payment failure depth, Frequent payment failures, Late night activity",Monitor,0.0,533.67,2,0.0,0,1.0
+O000003156,51.69,High,"Frequent payment failures, Late night activity",Monitor,0.0,17985.77,1,0.0,0,0.3333333333333333
+O000000002,51.69,High,"Payment failure depth, Frequent payment failures, Late night activity",Monitor,0.0,1045.38,2,0.0,0,0.4
+O000001020,51.69,High,"Payment failure depth, Frequent payment failures, Late night activity",Monitor,0.0,1745.88,4,0.0,0,0.8
+O000001398,51.69,High,"Payment failure depth, Frequent payment failures, Late night activity",Monitor,0.0,144.48,3,0.0,0,0.75
+O000003433,51.69,High,"Payment failure depth, Frequent payment failures, Late night activity",Monitor,0.0,883.63,2,0.0,0,0.5
+O000001007,51.69,High,"Payment failure depth, Frequent payment failures, Late night activity",Monitor,0.0,517.34,3,0.0,0,0.6
+O000001088,51.69,High,"Payment failure depth, Frequent payment failures, Late night activity",Monitor,0.0,4335.93,2,0.0,0,0.6666666666666666
+O000000223,51.69,High,"Payment failure depth, Frequent payment failures, Late night activity",Monitor,0.0,4519.15,2,0.0,0,0.8
+O000000788,51.69,High,Shared device,Monitor,0.0,1540.3,0,0.0,1,0.0
+O000001128,51.69,High,Frequent payment failures,Monitor,6756.51,7066.65,1,0.0,0,0.5
+O000003542,51.69,High,"Payment failure depth, Frequent payment failures, Late night activity",Monitor,0.0,11746.81,2,0.0,0,0.5
+O000004369,51.69,High,Frequent payment failures,Monitor,7006.38,7715.02,1,0.0,0,0.5
+O000002921,51.69,High,"Payment failure depth, Frequent payment failures",Monitor,3508.74,4342.92,2,0.0,0,0.3333333333333333
+O000000031,51.69,High,Frequent payment failures,Monitor,9223.77,11294.76,1,0.0,0,0.3333333333333333
+O000002798,51.69,High,Frequent payment failures,Monitor,927.03,1000.58,1,0.0,0,0.3333333333333333
+O000000292,51.69,High,Frequent payment failures,Monitor,5258.27,5416.73,0,0.25,0,0.3333333333333333
+O000000813,51.69,High,Frequent payment failures,Monitor,180.7,215.22,1,0.0,0,0.3333333333333333
+O000002364,51.69,High,"Payment failure depth, Frequent payment failures, Late night activity",Monitor,0.0,4665.74,2,0.0,0,0.5714285714285714
+O000004315,51.69,High,"Payment failure depth, Frequent payment failures, Late night activity",Monitor,0.0,2226.44,2,0.0,0,1.0
+O000003523,51.69,High,"Payment failure depth, Frequent payment failures, Late night activity",Monitor,0.0,6650.57,2,0.0,0,0.6666666666666666
+O000004274,51.69,High,"Payment failure depth, Frequent payment failures, Late night activity",Monitor,0.0,659.85,2,0.0,0,0.6666666666666666
+O000002001,51.69,High,"Payment failure depth, Frequent payment failures, Late night activity",Monitor,3709.38,4872.57,2,0.0,0,0.6666666666666666
+O000002252,51.69,High,"Payment failure depth, Frequent payment failures, Late night activity",Monitor,0.0,405.02,2,0.0,0,0.6666666666666666
+O000002272,51.69,High,"Payment failure depth, Frequent payment failures, Late night activity",Monitor,0.0,309.14,8,0.0,0,0.875
+O000001224,51.69,High,"Payment failure depth, Frequent payment failures, Late night activity",Monitor,0.0,1635.21,2,0.0,0,0.4
+O000001513,51.69,High,"Payment failure depth, Frequent payment failures, Late night activity",Monitor,0.0,2284.09,2,0.0,0,0.5
+O000002664,51.69,High,Frequent payment failures,Monitor,1272.33,1325.35,1,0.0,0,0.5
+O000003333,51.69,High,"Payment failure depth, Frequent payment failures, Late night activity",Monitor,0.0,1502.24,2,0.0,0,0.6666666666666666
+O000002667,51.69,High,"Payment failure depth, Frequent payment failures, Late night activity",Monitor,0.0,9047.28,4,0.0,0,0.8
+O000000308,51.69,High,"Payment failure depth, Frequent payment failures, Late night activity",Monitor,0.0,1725.54,2,0.0,0,0.7727272727272727
+O000000279,51.69,High,"Payment failure depth, Frequent payment failures, Late night activity",Monitor,0.0,964.26,2,0.0,0,0.6666666666666666
+O000004117,51.69,High,"Payment failure depth, Frequent payment failures",Monitor,9330.68,10271.85,2,0.0,0,0.4
+O000001862,51.69,High,"Payment failure depth, Frequent payment failures, Late night activity",Monitor,0.0,6479.3,2,0.0,0,0.6666666666666666
+O000001769,51.69,High,"Payment failure depth, Frequent payment failures, Late night activity",Monitor,0.0,1711.45,2,0.0,0,0.5
+O000001774,51.69,High,"Payment failure depth, Frequent payment failures, Late night activity",Monitor,0.0,3358.87,2,0.0,0,0.6666666666666666
+O000001389,51.69,High,Frequent payment failures,Monitor,607.6,674.33,1,0.0,0,0.5
+O000003683,51.69,High,Frequent payment failures,Monitor,2756.06,2878.52,1,0.0,0,0.5
+O000002145,51.69,High,"Payment failure depth, Frequent payment failures, Late night activity",Monitor,0.0,10522.01,2,0.0,0,0.5714285714285714
+O000004124,51.69,High,"Payment failure depth, Frequent payment failures",Monitor,8498.49,8839.62,2,0.0,0,0.5714285714285714
+O000004114,51.69,High,"Payment failure depth, Frequent payment failures, Late night activity",Monitor,0.0,7081.47,2,0.0,0,0.6666666666666666
+O000001584,51.69,High,"Payment failure depth, Frequent payment failures, Late night activity",Monitor,0.0,258.59,3,0.0,0,0.8695652173913043
+O000001758,51.69,High,"Payment failure depth, Frequent payment failures, Late night activity",Monitor,0.0,4061.64,2,0.0,0,0.6666666666666666
+O000001726,51.69,High,"Payment failure depth, Frequent payment failures, Late night activity",Monitor,0.0,13898.59,3,0.0,0,0.6666666666666666
+O000001686,51.69,High,"Payment failure depth, Frequent payment failures, Late night activity",Monitor,0.0,3111.45,3,0.0,0,0.8181818181818182
+O000000472,51.69,High,"Payment failure depth, Frequent payment failures, Late night activity",Monitor,0.0,6950.44,5,0.0,0,0.7692307692307693
+O000004010,51.69,High,"Shared device, Frequent payment failures, Late night activity",Monitor,0.0,414.25,1,0.0,1,0.3333333333333333
+O000003931,51.69,High,"Payment failure depth, Frequent payment failures, Late night activity",Monitor,0.0,863.53,2,0.0,0,0.6666666666666666
+O000003998,51.69,High,"Payment failure depth, Frequent payment failures, Late night activity",Monitor,0.0,450.13,2,0.0,0,0.6666666666666666
+O000000613,51.69,High,"Payment failure depth, Frequent payment failures, Late night activity",Monitor,0.0,2007.37,3,0.0,0,0.75
+O000000612,51.69,High,"Payment failure depth, Frequent payment failures, Late night activity",Monitor,0.0,207.03,4,0.0,0,0.75
+O000000829,51.69,High,"Payment failure depth, Frequent payment failures, Late night activity",Monitor,0.0,6142.19,3,0.0,0,0.5714285714285714
+O000004049,51.69,High,"Payment failure depth, Frequent payment failures, Late night activity",Monitor,0.0,8039.7,4,0.0,0,1.0
+O000001469,51.69,High,"Payment failure depth, Frequent payment failures, Late night activity",Monitor,0.0,5830.23,2,0.0,0,0.5
+O000001605,51.69,High,Frequent payment failures,Monitor,500.44,562.04,1,0.0,0,0.4
+O000000084,51.69,High,"Payment failure depth, Frequent payment failures, Late night activity",Monitor,0.0,8242.21,6,0.0,0,0.875
+O000004575,51.69,High,High historical RTO,Monitor,5787.59,5787.59,0,0.4,0,0.0
+O000004051,50.56,High,"High order value, Frequent payment failures",Monitor,0.0,20528.81,0,0.0,0,0.375
+O000002857,50.56,High,"Shared device, Late night activity",Monitor,0.0,651.07,0,0.0,1,0.0
+O000000784,50.56,High,"Shared device, Late night activity",Monitor,0.0,8208.38,0,0.2,1,0.0
+O000001124,50.56,High,"Frequent payment failures, Late night activity",Monitor,2411.27,2476.08,0,0.0,0,0.3333333333333333
+O000004193,50.56,High,"High order value, High historical RTO, Late night activity",Monitor,19118.16,19118.16,0,0.5,0,0.0
+O000000327,50.56,High,High order value,Monitor,0.0,33058.32,1,0.0,0,0.0
+O000000373,50.56,High,High order value,Monitor,0.0,23089.71,1,0.0,0,0.0
+O000003559,50.56,High,"High order value, High historical RTO, Frequent payment failures",Monitor,0.0,23197.77,0,0.3333333333333333,0,0.4
+O000002311,49.44,High,"High order value, Late night activity",Monitor,0.0,26309.91,0,0.0,0,0.0
+O000001408,49.44,High,High order value,Monitor,0.0,23480.19,0,0.0,0,0.25
+O000001114,49.44,High,High order value,Monitor,0.0,22076.99,0,0.0,0,0.0
+O000004596,49.44,High,"High historical RTO, Frequent payment failures, Late night activity",Monitor,0.0,5821.06,1,0.5,0,0.3333333333333333
+O000000968,49.44,High,"High order value, Frequent payment failures, Late night activity",Monitor,0.0,26814.31,1,0.0,0,0.3333333333333333
+O000002592,49.44,High,High order value,Monitor,0.0,22771.04,0,0.0,0,0.0
+O000004094,49.44,High,"High order value, Frequent payment failures, Late night activity",Monitor,0.0,22684.91,1,0.0,0,0.42857142857142855
+O000004234,49.44,High,"High order value, Frequent payment failures, Late night activity",Monitor,0.0,21263.64,0,0.0,0,0.3333333333333333
+O000000384,49.44,High,Frequent payment failures,Monitor,0.0,2324.81,0,0.0,0,0.3076923076923077
+O000004353,49.44,High,"High order value, Frequent payment failures, Late night activity",Monitor,0.0,19045.95,1,0.0,0,0.3333333333333333
+O000004469,49.44,High,Shared device,Monitor,0.0,1058.22,0,0.0,1,0.0
+O000003968,49.44,High,High order value,Monitor,0.0,25023.22,0,0.0,0,0.0
+O000001545,49.44,High,"High order value, Late night activity",Monitor,0.0,22388.32,1,0.0,0,0.2857142857142857
+O000001443,49.44,High,Frequent payment failures,Monitor,0.0,1354.16,0,0.0,0,0.4
+O000001600,49.44,High,"High order value, Frequent payment failures",Monitor,0.0,29351.46,0,0.0,0,0.42857142857142855
+O000003855,49.44,High,"High order value, Late night activity",Monitor,0.0,24974.04,1,0.0,0,0.0
+O000003834,48.31,High,"High historical RTO, Late night activity",Monitor,14615.44,14615.44,1,0.3333333333333333,0,0.25
+O000003201,48.31,High,"High historical RTO, Frequent payment failures",Monitor,0.0,9429.57,1,0.5,0,0.3333333333333333
+O000000379,48.31,High,"High historical RTO, Frequent payment failures",Monitor,0.0,3228.6,1,0.5,0,0.3333333333333333
+O000004129,48.31,High,"High order value, Frequent payment failures",Monitor,0.0,28683.06,1,0.0,0,1.0
+O000004120,48.31,High,"High order value, Frequent payment failures",Monitor,0.0,19186.32,0,0.0,0,0.3333333333333333
+O000003184,48.31,High,"High historical RTO, Frequent payment failures",Monitor,0.0,981.27,1,0.5,0,0.3333333333333333
+O000003236,48.31,High,"High order value, Late night activity",Monitor,0.0,22698.77,0,0.0,0,0.0
+O000000988,48.31,High,"High historical RTO, Late night activity",Monitor,9307.01,9307.01,0,1.0,0,0.0
+O000000808,48.31,High,"Payment failure depth, High historical RTO, Frequent payment failures",Monitor,0.0,6889.06,5,0.5,0,0.8461538461538461
+O000002301,48.31,High,"Payment failure depth, High historical RTO, Frequent payment failures",Monitor,0.0,1023.3,2,0.3333333333333333,0,0.625
+O000002018,48.31,High,"High historical RTO, Late night activity",Monitor,0.0,17810.02,0,0.6666666666666666,0,0.0
+O000001044,48.31,High,"High order value, Late night activity",Monitor,0.0,27492.3,0,0.0,0,0.0
+O000000597,48.31,High,"Payment failure depth, High historical RTO, Frequent payment failures",Monitor,0.0,9320.22,2,1.0,0,0.6666666666666666
+O000001936,48.31,High,"High historical RTO, Late night activity",Monitor,0.0,9845.25,0,0.5,0,0.0
+O000001968,48.31,High,"Payment failure depth, High historical RTO, Frequent payment failures",Monitor,0.0,381.2,3,0.3333333333333333,0,0.8
+O000003155,48.31,High,"High order value, Frequent payment failures",Monitor,0.0,21993.37,0,0.0,0,0.5
+O000000457,48.31,High,"High historical RTO, Frequent payment failures",Monitor,0.0,503.31,1,0.3333333333333333,0,0.7272727272727273
+O000001825,48.31,High,"Payment failure depth, High historical RTO, Frequent payment failures",Monitor,0.0,11314.16,4,0.3333333333333333,0,0.8
+O000004102,48.31,High,"High historical RTO, Late night activity",Monitor,1169.26,1169.26,1,0.75,0,0.2
+O000004553,48.31,High,"Payment failure depth, High historical RTO, Frequent payment failures",Monitor,0.0,165.72,2,0.3333333333333333,0,0.7857142857142857
+O000000649,48.31,High,"High order value, Frequent payment failures",Monitor,0.0,22221.68,0,0.0,0,0.4
+O000000114,48.31,High,"High historical RTO, Frequent payment failures",Monitor,0.0,13244.1,1,0.5,0,0.3333333333333333
+O000000025,48.31,High,"High historical RTO, Frequent payment failures",Monitor,0.0,2219.3,1,0.5,0,0.5
+O000000660,47.19,High,High historical RTO,Monitor,8988.8,8988.8,0,0.5,0,0.0
+O000004371,47.19,High,"High historical RTO, Frequent payment failures",Monitor,2157.6,2157.6,0,0.5,0,0.3333333333333333
+O000004419,47.19,High,"Payment failure depth, Frequent payment failures, Late night activity",Monitor,0.0,3218.93,2,0.0,0,0.5
+O000000080,47.19,High,"Frequent payment failures, Late night activity",Monitor,0.0,904.88,1,0.0,0,0.3333333333333333
+O000000507,47.19,High,"High historical RTO, Frequent payment failures, Late night activity",Monitor,0.0,6078.76,1,0.5,0,0.3333333333333333
+O000004016,47.19,High,"Frequent payment failures, Late night activity",Monitor,2562.52,3474.02,1,0.0,0,0.5
+O000004059,47.19,High,"High historical RTO, Frequent payment failures",Monitor,4008.98,4008.98,0,0.3333333333333333,0,0.4
+O000004037,47.19,High,"Payment failure depth, Frequent payment failures, Late night activity",Monitor,0.0,1556.83,3,0.0,0,0.42857142857142855
+O000000133,47.19,High,High historical RTO,Monitor,5946.32,5946.32,0,1.0,0,0.0
+O000000863,47.19,High,High historical RTO,Monitor,2334.69,2334.69,0,0.5,0,0.0
+O000001065,47.19,High,"Payment failure depth, Frequent payment failures, Late night activity",Monitor,0.0,8177.6,2,0.0,0,0.42857142857142855
+O000000207,47.19,High,"High historical RTO, Frequent payment failures",Monitor,7546.54,7546.54,0,1.0,0,0.6666666666666666
+O000000416,47.19,High,"High historical RTO, Frequent payment failures",Monitor,7247.5,7247.5,0,0.3333333333333333,0,0.4
+O000002509,47.19,High,High historical RTO,Monitor,2590.59,2590.59,0,1.0,0,0.0
+O000003675,47.19,High,Risk model composite score trigger,Monitor,7721.21,8409.01,1,0.0,0,0.0
+O000002988,47.19,High,"Payment failure depth, Frequent payment failures, Late night activity",Monitor,0.0,797.32,4,0.0,0,0.6666666666666666
+O000002786,47.19,High,"High historical RTO, Frequent payment failures, Late night activity",Monitor,0.0,3344.05,1,1.0,0,0.5
+O000000879,47.19,High,"Frequent payment failures, Late night activity",Monitor,0.0,9492.51,1,0.0,0,0.4
+O000003038,47.19,High,"Payment failure depth, Frequent payment failures, Late night activity",Monitor,0.0,5335.7,2,0.0,0,0.3333333333333333
+O000000105,47.19,High,High historical RTO,Monitor,2611.71,2611.71,0,0.5,0,0.2
+O000004309,47.19,High,"Payment failure depth, Frequent payment failures, Late night activity",Monitor,0.0,1160.97,2,0.0,0,0.4
+O000004279,47.19,High,High historical RTO,Monitor,10447.49,10447.49,0,1.0,0,0.0
+O000000945,47.19,High,High historical RTO,Monitor,458.97,458.97,0,1.0,0,0.0
+O000002745,47.19,High,"High historical RTO, Frequent payment failures",Monitor,239.91,239.91,0,0.3333333333333333,0,0.4
+O000003750,47.19,High,"Payment failure depth, Frequent payment failures, Late night activity",Monitor,510.07,725.48,3,0.0,0,0.7
+O000001048,47.19,High,High historical RTO,Monitor,3134.2,3134.2,0,0.3333333333333333,0,0.0
+O000002418,47.19,High,"High historical RTO, Frequent payment failures",Monitor,4196.51,4196.51,0,1.0,0,0.3333333333333333
+O000001148,47.19,High,"Shared device, High historical RTO",Monitor,16443.75,16443.75,0,0.3333333333333333,1,0.0
+O000003307,47.19,High,"Payment failure depth, Frequent payment failures, Late night activity",Monitor,0.0,3660.4,2,0.0,0,0.5714285714285714
+O000000411,47.19,High,High historical RTO,Monitor,298.8,298.8,0,0.3333333333333333,0,0.0
+O000001042,47.19,High,"Frequent payment failures, Late night activity",Monitor,0.0,1326.39,1,0.0,0,0.3333333333333333
+O000000565,47.19,High,"High historical RTO, Frequent payment failures",Monitor,7540.52,7540.52,0,0.5,0,0.5
+O000002748,47.19,High,"Frequent payment failures, Late night activity",Monitor,0.0,1657.94,1,0.0,0,0.5
+O000001507,47.19,High,"Shared device, High historical RTO",Monitor,0.0,2121.75,0,0.5,1,0.0
+O000004074,47.19,High,"Shared device, High historical RTO",Monitor,5331.67,5331.67,0,0.5,1,0.0
+O000003986,47.19,High,"High historical RTO, Frequent payment failures",Monitor,5577.43,5577.43,0,0.5,0,0.3333333333333333
+O000001581,47.19,High,High historical RTO,Monitor,12967.28,12967.28,0,1.0,0,0.0
+O000003999,47.19,High,"Payment failure depth, Late night activity",Monitor,0.0,4418.05,2,0.0,0,0.0
+O000001486,47.19,High,High historical RTO,Monitor,5312.36,5312.36,0,0.5,0,0.0
+O000001342,47.19,High,"Payment failure depth, Frequent payment failures, Late night activity",Monitor,0.0,4861.02,2,0.2,0,0.5454545454545454
+O000004541,47.19,High,"Payment failure depth, Frequent payment failures, Late night activity",Monitor,0.0,2500.9,3,0.0,0,0.6666666666666666
+O000003380,47.19,High,"Frequent payment failures, Late night activity",Monitor,0.0,894.04,1,0.0,0,0.6
+O000003296,47.19,High,"Payment failure depth, Frequent payment failures, Late night activity",Monitor,0.0,3009.95,2,0.0,0,0.5
+O000001450,47.19,High,"High historical RTO, Frequent payment failures",Monitor,3103.4,3103.4,0,0.5,0,0.3333333333333333
+O000001984,47.19,High,"Payment failure depth, Frequent payment failures, Late night activity",Monitor,0.0,1905.29,2,0.0,0,0.6
+O000002696,47.19,High,High historical RTO,Monitor,4745.99,4745.99,0,1.0,0,0.0
+O000000334,47.19,High,Risk model composite score trigger,Monitor,1644.76,2048.96,1,0.0,0,0.25
+O000000361,47.19,High,"Payment failure depth, Late night activity",Monitor,0.0,581.78,3,0.0,0,0.0
+O000004166,47.19,High,"Payment failure depth, Late night activity",Monitor,0.0,977.13,2,0.0,0,0.0
+O000003204,47.19,High,"High historical RTO, Frequent payment failures",Monitor,0.0,1555.64,0,0.5,0,0.3333333333333333
+O000001197,47.19,High,High historical RTO,Monitor,5543.95,5811.76,0,0.3333333333333333,0,0.0
+O000002864,46.07,High,"Payment failure depth, Frequent payment failures",Monitor,0.0,5250.45,2,0.0,0,0.6666666666666666
+O000003936,46.07,High,"Payment failure depth, Frequent payment failures",Monitor,0.0,7041.6,2,0.0,0,0.6666666666666666
+O000003915,46.07,High,"Frequent payment failures, Late night activity",Monitor,0.0,461.89,0,0.0,0,0.5
+O000002948,46.07,High,"Payment failure depth, Frequent payment failures",Monitor,0.0,18211.7,2,0.0,0,0.6666666666666666
+O000004615,46.07,High,"Payment failure depth, Frequent payment failures",Monitor,0.0,8677.6,4,0.0,0,0.8571428571428571
+O000004393,46.07,High,"Frequent payment failures, Late night activity",Monitor,4363.34,4385.41,1,0.0,0,0.4
+O000004518,46.07,High,"Payment failure depth, Frequent payment failures",Monitor,5696.57,7238.49,2,0.0,0,0.6666666666666666
+O000004502,46.07,High,"Payment failure depth, Frequent payment failures",Monitor,0.0,221.58,3,0.0,0,0.75
+O000003349,46.07,High,Shared device,Monitor,0.0,3102.2,0,0.0,1,0.0
+O000000148,46.07,High,"Payment failure depth, Frequent payment failures, Late night activity",Monitor,0.0,11653.9,2,0.2,0,0.5454545454545454
+O000000594,46.07,High,"Payment failure depth, Frequent payment failures",Monitor,0.0,9080.08,2,0.2,0,0.5454545454545454
+O000004440,46.07,High,"Payment failure depth, Frequent payment failures",Monitor,0.0,392.64,3,0.0,0,0.75
+O000000135,46.07,High,Late night activity,Monitor,0.0,18176.09,0,0.0,0,0.0
+O000004452,46.07,High,"Payment failure depth, Frequent payment failures",Monitor,0.0,6554.81,2,0.0,0,0.6666666666666666
+O000001684,46.07,High,"Payment failure depth, Frequent payment failures",Monitor,0.0,7514.33,2,0.0,0,0.5
+O000001594,46.07,High,"Payment failure depth, Frequent payment failures",Monitor,0.0,176.31,6,0.0,0,0.8695652173913043
+O000001704,46.07,High,"Payment failure depth, Frequent payment failures",Monitor,1380.96,1727.06,2,0.0,0,0.6666666666666666
+O000001352,46.07,High,"Payment failure depth, Frequent payment failures",Monitor,0.0,537.99,3,0.0,0,0.7647058823529411
+O000000734,46.07,High,"Payment failure depth, Frequent payment failures",Monitor,0.0,113.64,3,0.0,0,0.7692307692307693
+O000001446,46.07,High,"Payment failure depth, Frequent payment failures",Monitor,0.0,568.17,3,0.0,0,0.8666666666666667
+O000001319,46.07,High,"Payment failure depth, Frequent payment failures",Monitor,0.0,18547.32,2,0.2,0,0.5454545454545454
+O000004517,46.07,High,"Payment failure depth, Frequent payment failures",Monitor,0.0,4866.54,3,0.0,0,1.0
+O000000076,46.07,High,"Payment failure depth, Frequent payment failures",Monitor,0.0,6529.6,2,0.2,0,0.4444444444444444
+O000003112,46.07,High,"Frequent payment failures, Late night activity",Monitor,0.0,674.14,0,0.0,0,0.3333333333333333
+O000001288,46.07,High,"Payment failure depth, Frequent payment failures",Monitor,0.0,4213.73,4,0.0,0,0.7647058823529411
+O000001173,46.07,High,Shared device,Monitor,0.0,3348.46,0,0.0,1,0.0
+O000001159,46.07,High,"Payment failure depth, Frequent payment failures",Monitor,0.0,9586.56,2,0.0,0,0.75
+O000002461,46.07,High,"Payment failure depth, Frequent payment failures",Monitor,0.0,1916.27,5,0.0,0,0.8333333333333334
+O000002232,46.07,High,"Payment failure depth, Frequent payment failures",Monitor,0.0,611.46,3,0.0,0,0.75
+O000002922,46.07,High,"Payment failure depth, Frequent payment failures",Monitor,0.0,3124.5,2,0.0,0,0.6666666666666666
+O000000040,46.07,High,Shared device,Monitor,0.0,1175.6,0,0.0,1,0.0
+O000002615,46.07,High,"Payment failure depth, Frequent payment failures",Monitor,0.0,11812.85,2,0.0,0,0.625
+O000000542,46.07,High,Late night activity,Monitor,4326.98,4326.98,1,0.0,0,0.0
+O000002828,46.07,High,"Payment failure depth, Frequent payment failures",Monitor,0.0,6011.25,2,0.0,0,0.6666666666666666
+O000002993,46.07,High,"Payment failure depth, Frequent payment failures",Monitor,0.0,239.27,4,0.0,0,0.8
+O000002637,46.07,High,"Payment failure depth, Frequent payment failures",Monitor,0.0,252.72,3,0.0,0,0.9166666666666666
+O000000568,46.07,High,"Payment failure depth, Frequent payment failures",Monitor,0.0,14221.64,2,0.0,0,0.5
+O000004171,46.07,High,"Payment failure depth, Frequent payment failures",Monitor,0.0,268.73,3,0.0,0,0.75
+O000004085,46.07,High,"Payment failure depth, Frequent payment failures",Monitor,0.0,7274.48,2,0.0,0,0.6666666666666666
+O000003833,46.07,High,"Payment failure depth, Frequent payment failures",Monitor,0.0,4462.2,5,0.0,0,0.8333333333333334
+O000003818,46.07,High,"Payment failure depth, Frequent payment failures",Monitor,0.0,8144.91,2,0.0,0,0.5
+O000003884,46.07,High,"Payment failure depth, Frequent payment failures",Monitor,0.0,1489.54,2,0.0,0,0.6666666666666666
+O000003860,46.07,High,"Payment failure depth, Frequent payment failures",Monitor,0.0,16803.48,3,0.0,0,0.6
+O000001740,46.07,High,"Payment failure depth, Frequent payment failures",Monitor,0.0,12516.4,2,0.0,0,0.4
+O000001737,46.07,High,"Payment failure depth, Frequent payment failures",Monitor,0.0,269.53,3,0.0,0,0.7142857142857143
+O000001974,46.07,High,"Payment failure depth, Frequent payment failures",Monitor,0.0,8806.02,2,0.0,0,0.5
+O000002004,46.07,High,Late night activity,Monitor,7522.26,7522.26,1,0.0,0,0.0
+O000003188,46.07,High,"Shared device, Frequent payment failures",Monitor,0.0,815.98,1,0.0,1,0.5
+O000002676,46.07,High,"Payment failure depth, Frequent payment failures",Monitor,0.0,2200.56,2,0.0,0,0.6666666666666666
+O000002774,46.07,High,"Payment failure depth, Frequent payment failures",Monitor,0.0,267.25,2,0.0,0,0.6666666666666666
+O000000202,46.07,High,"Payment failure depth, Frequent payment failures",Monitor,0.0,6162.03,2,0.0,0,0.6666666666666666
+O000002231,46.07,High,"Payment failure depth, Frequent payment failures",Monitor,0.0,4342.45,3,0.0,0,0.75
+O000002210,46.07,High,"Payment failure depth, Frequent payment failures",Monitor,0.0,3119.94,5,0.0,0,0.9
+O000004512,46.07,High,"Payment failure depth, Frequent payment failures",Monitor,0.0,2293.1,2,0.0,0,0.6666666666666666
+O000004507,46.07,High,"Frequent payment failures, Late night activity",Monitor,3967.6,4516.95,1,0.0,0,0.3333333333333333
+O000002614,46.07,High,Frequent payment failures,Monitor,0.0,18577.81,0,0.0,0,0.3333333333333333
+O000000939,46.07,High,"Payment failure depth, Frequent payment failures",Monitor,0.0,484.34,2,0.0,0,0.4
+O000004347,46.07,High,"Payment failure depth, Frequent payment failures",Monitor,0.0,1818.58,2,0.0,0,0.6666666666666666
+O000004356,46.07,High,Shared device,Monitor,0.0,1072.92,0,0.0,1,0.0
+O000004278,46.07,High,"Frequent payment failures, Late night activity",Monitor,1567.07,1682.7,1,0.0,0,0.3333333333333333
+O000004238,46.07,High,"Payment failure depth, Frequent payment failures",Monitor,3405.03,4271.91,3,0.0,0,0.75
+O000003409,46.07,High,Frequent payment failures,Monitor,0.0,17721.78,1,0.0,0,0.5
+O000000964,46.07,High,"Payment failure depth, Frequent payment failures",Monitor,0.0,217.88,2,0.0,0,1.0
+O000000527,46.07,High,Shared device,Monitor,0.0,5149.28,0,0.0,1,0.0
+O000000502,46.07,High,Frequent payment failures,Monitor,0.0,18632.06,0,0.0,0,0.5
+O000000226,46.07,High,"Payment failure depth, Frequent payment failures",Monitor,0.0,1541.16,2,0.0,0,0.6666666666666666
+O000003505,46.07,High,"Shared device, Frequent payment failures",Monitor,0.0,5040.49,0,0.0,1,0.3333333333333333
+O000003513,46.07,High,"Payment failure depth, Frequent payment failures",Monitor,0.0,678.19,2,0.0,0,0.6666666666666666
+O000002360,46.07,High,"Frequent payment failures, Late night activity",Monitor,2741.22,2741.22,1,0.25,0,0.42857142857142855
+O000003531,46.07,High,"Payment failure depth, Frequent payment failures",Monitor,0.0,7852.04,2,0.0,0,0.6666666666666666
+O000003484,46.07,High,"Payment failure depth, Frequent payment failures",Monitor,0.0,8670.12,2,0.0,0,0.6666666666666666
+O000000821,46.07,High,"Payment failure depth, Frequent payment failures",Monitor,0.0,687.15,2,0.0,0,0.375
+O000000718,44.94,High,Shared device,Monitor,0.0,4539.68,0,0.0,1,0.0
+O000001341,44.94,High,"Shared device, Late night activity",Monitor,0.0,2955.68,0,0.0,1,0.0
+O000002860,44.94,High,High order value,Monitor,0.0,58010.23,0,0.0,0,0.25
+O000001782,44.94,High,Risk model composite score trigger,Monitor,18389.29,18389.29,0,0.25,0,0.0
+O000003193,44.94,High,Frequent payment failures,Monitor,10327.59,10963.81,0,0.0,0,0.3333333333333333
+O000002058,44.94,High,"Shared device, Late night activity",Monitor,0.0,12788.04,0,0.0,1,0.0
+O000002532,44.94,High,Shared device,Monitor,0.0,1836.98,0,0.0,1,0.0
+O000003442,44.94,High,Shared device,Monitor,4065.96,4065.96,0,0.14285714285714285,1,0.3
+O000002747,44.94,High,Shared device,Monitor,0.0,1341.28,0,0.0,1,0.0
+O000000186,44.94,High,Shared device,Monitor,0.0,6958.21,0,0.14285714285714285,1,0.3
+O000002627,44.94,High,"High order value, Late night activity",Monitor,0.0,21790.99,0,0.16666666666666666,0,0.14285714285714285
+O000000832,44.94,High,Shared device,Monitor,0.0,457.62,0,0.0,1,0.0
+O000002611,44.94,High,Frequent payment failures,Monitor,2782.37,3002.13,0,0.0,0,0.3333333333333333
+O000000698,43.82,High,High order value,Monitor,0.0,247966.08,0,0.0,0,0.0
+O000000295,43.82,High,"High order value, Late night activity",Monitor,0.0,19933.68,0,0.0,0,0.2
+O000002598,43.82,High,"Frequent payment failures, Late night activity",Monitor,0.0,2367.06,0,0.0,0,0.4
+O000002630,43.82,High,"Payment failure depth, Frequent payment failures",Monitor,0.0,1902.27,2,0.0,0,0.3076923076923077
+O000002586,43.82,High,"High order value, Frequent payment failures",Monitor,0.0,23594.89,1,0.0,0,0.4
+O000003471,43.82,High,"High order value, Frequent payment failures",Monitor,0.0,72495.19,0,0.0,0,0.3333333333333333
+O000002349,43.82,High,High order value,Monitor,0.0,24635.55,0,0.0,0,0.0
+O000000213,43.82,High,High order value,Monitor,0.0,33263.46,1,0.0,0,0.2
+O000003692,43.82,High,"High order value, Frequent payment failures",Monitor,0.0,19626.11,1,0.0,0,0.42857142857142855
+O000002119,43.82,High,"High order value, Frequent payment failures",Monitor,0.0,20848.5,1,0.0,0,0.42857142857142855
+O000000244,43.82,High,High order value,Monitor,0.0,21168.1,1,0.0,0,0.25
+O000002447,43.82,High,High order value,Monitor,0.0,29043.85,0,0.0,0,0.0
+O000003649,43.82,High,High order value,Monitor,0.0,23052.08,0,0.0,0,0.0
+O000003648,43.82,High,High order value,Monitor,0.0,23984.38,0,0.0,0,0.0
+O000002743,43.82,High,High order value,Monitor,0.0,20426.75,0,0.0,0,0.0
+O000002898,43.82,High,"High historical RTO, Frequent payment failures",Monitor,0.0,2042.06,1,0.5,0,0.3333333333333333
+O000001573,43.82,High,"High order value, Frequent payment failures",Monitor,0.0,69849.92,1,0.0,0,0.4
+O000001428,43.82,High,High order value,Monitor,0.0,23421.61,0,0.0,0,0.0
+O000001614,43.82,High,"Payment failure depth, Frequent payment failures",Monitor,0.0,5902.11,2,0.0,0,0.4
+O000004045,43.82,High,"Payment failure depth, Frequent payment failures",Monitor,8781.79,12203.34,2,0.0,0,0.4
+O000004041,43.82,High,"High historical RTO, Frequent payment failures",Monitor,0.0,14650.24,1,0.3333333333333333,0,0.5
+O000001511,43.82,High,"High order value, Frequent payment failures",Monitor,0.0,19241.91,1,0.0,0,0.5
+O000001226,43.82,High,"High order value, Late night activity",Monitor,0.0,25849.86,0,0.2,0,0.16666666666666666
+O000001337,43.82,High,"High order value, Frequent payment failures",Monitor,0.0,31160.64,1,0.0,0,0.3333333333333333
+O000004340,43.82,High,High order value,Monitor,0.0,24008.05,0,0.0,0,0.0
+O000000941,43.82,High,"Frequent payment failures, Late night activity",Monitor,0.0,3928.47,0,0.0,0,0.3076923076923077
+O000000756,43.82,High,High order value,Monitor,0.0,24513.42,0,0.0,0,0.0
+O000003325,43.82,High,High order value,Monitor,0.0,21098.32,0,0.0,0,0.0
+O000003401,43.82,High,High order value,Monitor,0.0,24590.08,0,0.0,0,0.0
+O000000145,42.7,High,"High historical RTO, Late night activity",Monitor,0.0,1194.75,0,0.3333333333333333,0,0.0
+O000004458,42.7,High,High order value,Monitor,21048.83,21048.83,0,0.0,0,0.0
+O000004467,42.7,High,"High order value, Late night activity",Monitor,0.0,35934.42,0,0.0,0,0.0
+O000004574,42.7,High,High order value,Monitor,35157.63,37776.56,0,0.0,0,0.0
+O000004528,42.7,High,High order value,Monitor,0.0,32437.72,0,0.0,0,0.0
+O000002589,42.7,High,"High historical RTO, Frequent payment failures, Late night activity",Monitor,0.0,2584.97,1,0.5,0,0.3333333333333333
+O000002552,42.7,High,High order value,Monitor,0.0,42311.47,0,0.0,0,0.0
+O000002556,42.7,High,"High historical RTO, Frequent payment failures, Late night activity",Monitor,0.0,6747.05,1,0.5,0,0.3333333333333333
+O000003284,42.7,High,"High order value, Late night activity",Monitor,0.0,26262.42,1,0.0,0,0.0
+O000003273,42.7,High,High order value,Monitor,0.0,23183.94,0,0.0,0,0.0
+O000002501,42.7,High,"High order value, Late night activity",Monitor,0.0,21556.59,0,0.0,0,0.0
+O000002354,42.7,High,High historical RTO,Monitor,0.0,3789.67,0,0.5,0,0.0
+O000003508,42.7,High,High order value,Monitor,0.0,20306.85,0,0.0,0,0.0
+O000002224,42.7,High,"High historical RTO, Frequent payment failures, Late night activity",Monitor,0.0,5894.03,1,0.5,0,0.3333333333333333
+O000000171,42.7,High,High order value,Monitor,0.0,27775.33,0,0.0,0,0.0
+O000003554,42.7,High,High order value,Monitor,0.0,19699.66,0,0.0,0,0.0
+O000002117,42.7,High,High historical RTO,Monitor,616.33,616.33,0,0.5,0,0.0
+O000002097,42.7,High,High historical RTO,Monitor,1460.92,1460.92,0,0.3333333333333333,0,0.0
+O000002095,42.7,High,"High order value, Frequent payment failures, Late night activity",Monitor,0.0,19351.79,0,0.0,0,0.3333333333333333
+O000002065,42.7,High,"High historical RTO, Late night activity",Monitor,0.0,3756.83,1,0.3333333333333333,0,0.25
+O000002267,42.7,High,"High historical RTO, Frequent payment failures",Monitor,6331.14,6331.14,0,0.5,0,0.3333333333333333
+O000002201,42.7,High,High order value,Monitor,0.0,20959.69,0,0.0,0,0.0
+O000003582,42.7,High,Shared device,Monitor,0.0,5824.83,0,0.0,1,0.0
+O000002194,42.7,High,High order value,Monitor,0.0,19463.2,0,0.0,0,0.0
+O000001885,42.7,High,High historical RTO,Monitor,9371.66,9371.66,0,1.0,0,0.0
+O000002036,42.7,High,High order value,Monitor,0.0,25103.79,0,0.0,0,0.0
+O000003292,42.7,High,"High order value, Late night activity",Monitor,0.0,23725.81,0,0.0,0,0.0
+O000003881,42.7,High,"High order value, Frequent payment failures",Monitor,0.0,28179.36,0,0.0,0,0.3333333333333333
+O000003904,42.7,High,High order value,Monitor,0.0,31183.99,0,0.0,0,0.0
+O000003862,42.7,High,High order value,Monitor,0.0,19640.94,0,0.0,0,0.0
+O000003843,42.7,High,"High order value, Late night activity",Monitor,0.0,20929.78,0,0.0,0,0.0
+O000003815,42.7,High,"High order value, Frequent payment failures",Monitor,0.0,18984.51,0,0.0,0,0.3333333333333333
+O000001609,42.7,High,High historical RTO,Monitor,6965.29,6965.29,0,0.3333333333333333,0,0.0
+O000001705,42.7,High,"High order value, Late night activity",Monitor,0.0,29888.04,0,0.0,0,0.0
+O000001646,42.7,High,Frequent payment failures,Monitor,0.0,11310.78,0,0.0,0,0.42857142857142855
+O000001621,42.7,High,High historical RTO,Monitor,5915.28,5915.28,1,0.5,0,0.2
+O000001403,42.7,High,"Frequent payment failures, Late night activity",Monitor,0.0,2032.12,0,0.0,0,0.4
+O000002895,42.7,High,High order value,Monitor,36701.14,38487.6,0,0.0,0,0.0
+O000002863,42.7,High,High historical RTO,Monitor,3480.75,3480.75,1,0.3333333333333333,0,0.25
+O000003008,42.7,High,High order value,Monitor,0.0,19084.77,0,0.0,0,0.0
+O000002964,42.7,High,High order value,Monitor,0.0,25848.0,0,0.0,0,0.0
+O000001310,42.7,High,High historical RTO,Monitor,0.0,3243.58,0,0.5,0,0.0
+O000001261,42.7,High,High historical RTO,Monitor,9362.05,9362.05,0,0.3333333333333333,0,0.0
+O000001464,42.7,High,High order value,Monitor,0.0,22917.12,0,0.0,0,0.0
+O000001460,42.7,High,Risk model composite score trigger,Monitor,0.0,18392.1,0,0.0,0,0.16666666666666666
+O000000592,42.7,High,High historical RTO,Monitor,9673.62,9673.62,0,0.6666666666666666,0,0.0
+O000000536,42.7,High,High order value,Monitor,27865.92,27865.92,0,0.0,0,0.0
+O000000548,42.7,High,High historical RTO,Monitor,0.0,2981.11,0,0.3333333333333333,0,0.0
+O000001002,42.7,High,"High historical RTO, Late night activity",Monitor,0.0,1026.66,0,1.0,0,0.0
+O000000892,42.7,High,High order value,Monitor,0.0,22685.02,0,0.0,0,0.0
+O000000915,42.7,High,"High order value, Late night activity",Monitor,0.0,27240.24,0,0.0,0,0.0
+O000000691,42.7,High,High historical RTO,Monitor,607.15,607.15,0,0.5,0,0.0
+O000000675,42.7,High,"High historical RTO, Frequent payment failures",Monitor,0.0,1905.29,0,0.3333333333333333,0,0.4
+O000000849,42.7,High,"High historical RTO, Late night activity",Monitor,0.0,8123.09,1,0.6666666666666666,0,0.25
+O000003141,42.7,High,High order value,Monitor,20536.27,20633.68,0,0.0,0,0.2
+O000003127,42.7,High,"High order value, Late night activity",Monitor,0.0,19538.99,0,0.0,0,0.0
+O000003064,42.7,High,High historical RTO,Monitor,7909.76,7909.76,0,1.0,0,0.0
+O000003039,42.7,High,"High historical RTO, Frequent payment failures, Late night activity",Monitor,0.0,262.15,1,0.3333333333333333,0,0.7272727272727273
+O000004492,42.7,High,Shared device,Monitor,0.0,207.39,0,0.0,1,0.0
+O000000017,42.7,High,High order value,Monitor,0.0,33170.45,0,0.0,0,0.0
+O000004562,42.7,High,High order value,Monitor,0.0,37500.99,0,0.0,0,0.0
+O000000047,42.7,High,High order value,Monitor,0.0,20918.18,0,0.0,0,0.0
+O000004509,41.57,Medium,Frequent payment failures,Monitor,0.0,5489.93,1,0.0,0,0.5
+O000002830,41.57,Medium,"High historical RTO, Frequent payment failures, Late night activity",Monitor,10032.07,10032.07,0,0.5,0,0.3333333333333333
+O000003000,41.57,Medium,"High historical RTO, Late night activity",Monitor,11981.33,11981.33,0,1.0,0,0.0
+O000003128,41.57,Medium,"Payment failure depth, Frequent payment failures",Monitor,0.0,2561.91,2,0.0,0,0.5
+O000003122,41.57,Medium,Frequent payment failures,Monitor,0.0,3667.09,1,0.0,0,0.6
+O000004504,41.57,Medium,"High historical RTO, Late night activity",Monitor,7693.41,7693.41,0,1.0,0,0.0
+O000004460,41.57,Medium,Frequent payment failures,Monitor,0.0,889.02,1,0.0,0,0.5
+O000003417,41.57,Medium,Frequent payment failures,Monitor,0.0,1476.21,1,0.0,0,0.3333333333333333
+O000002335,41.57,Medium,"High historical RTO, Frequent payment failures",Monitor,0.0,3537.05,0,0.5,0,0.5
+O000002366,41.57,Medium,"Payment failure depth, Frequent payment failures",Monitor,0.0,8801.92,2,0.0,0,0.5714285714285714
+O000000284,41.57,Medium,"High historical RTO, Frequent payment failures",Monitor,0.0,9614.44,0,0.3333333333333333,0,0.4
+O000003558,41.57,Medium,"High historical RTO, Late night activity",Monitor,600.94,600.94,0,0.5,0,0.0
+O000003315,41.57,Medium,"High historical RTO, Late night activity",Monitor,6939.07,6939.07,0,0.6666666666666666,0,0.0
+O000003123,41.57,Medium,"High historical RTO, Frequent payment failures",Monitor,0.0,5709.43,0,0.3333333333333333,0,0.5
+O000002879,41.57,Medium,"Shared device, High historical RTO",Monitor,0.0,12531.01,0,0.5,1,0.0
+O000002700,41.57,Medium,"Payment failure depth, Frequent payment failures",Monitor,0.0,7788.79,2,0.0,0,0.42857142857142855
+O000002599,41.57,Medium,Frequent payment failures,Monitor,0.0,2318.86,1,0.0,0,0.3333333333333333
+O000002759,41.57,Medium,"Payment failure depth, Frequent payment failures",Monitor,0.0,3563.91,2,0.0,0,0.5
+O000002720,41.57,Medium,"High historical RTO, Late night activity",Monitor,3312.07,3312.07,0,1.0,0,0.0
+O000003264,41.57,Medium,High historical RTO,Monitor,11022.99,11022.99,0,1.0,0,0.0
+O000003276,41.57,Medium,"High historical RTO, Late night activity",Monitor,8436.53,8436.53,0,0.5,0,0.0
+O000003311,41.57,Medium,"High historical RTO, Late night activity",Monitor,0.0,11365.07,0,0.5,0,0.0
+O000004019,41.57,Medium,"High historical RTO, Late night activity",Monitor,5980.84,5980.84,0,0.75,0,0.2
+O000001949,41.57,Medium,"High historical RTO, Frequent payment failures, Late night activity",Monitor,6268.49,6268.49,0,0.6666666666666666,0,0.5714285714285714
+O000003929,41.57,Medium,Frequent payment failures,Monitor,0.0,1933.0,1,0.0,0,0.5
+O000003937,41.57,Medium,"High historical RTO, Late night activity",Monitor,1341.24,1341.24,0,1.0,0,0.0
+O000001747,41.57,Medium,"Shared device, High historical RTO",Monitor,0.0,5426.66,0,0.3333333333333333,1,0.0
+O000001721,41.57,Medium,Frequent payment failures,Monitor,0.0,3504.12,1,0.0,0,0.3333333333333333
+O000004600,41.57,Medium,Payment failure depth,Monitor,0.0,1851.2,2,0.0,0,0.0
+O000000004,41.57,Medium,"High historical RTO, Frequent payment failures",Monitor,0.0,5184.57,0,0.3333333333333333,0,0.4
+O000004378,41.57,Medium,"High historical RTO, Late night activity",Monitor,2947.89,2947.89,0,1.0,0,0.0
+O000000848,41.57,Medium,"High historical RTO, Late night activity",Monitor,1084.72,1084.72,0,1.0,0,0.0
+O000000682,41.57,Medium,Frequent payment failures,Monitor,0.0,742.12,1,0.0,0,0.5
+O000000081,41.57,Medium,"High historical RTO, Frequent payment failures",Monitor,0.0,9041.8,0,0.3333333333333333,0,0.4
+O000000824,41.57,Medium,High order value,Monitor,0.0,21607.03,0,0.0,0,0.0
+O000000581,41.57,Medium,"High historical RTO, Late night activity",Monitor,1740.1,1740.1,0,1.0,0,0.0
+O000004204,41.57,Medium,"Payment failure depth, Frequent payment failures",Monitor,0.0,1284.65,2,0.0,0,0.5714285714285714
+O000000993,41.57,Medium,"High historical RTO, Late night activity",Monitor,6859.16,6859.16,0,0.3333333333333333,0,0.0
+O000001008,41.57,Medium,"High historical RTO, Late night activity",Monitor,1533.35,1533.35,0,0.5,0,0.0
+O000001602,41.57,Medium,Frequent payment failures,Monitor,0.0,447.25,1,0.0,0,0.6666666666666666
+O000004087,41.57,Medium,"High historical RTO, Late night activity",Monitor,16307.61,16307.61,0,0.5,0,0.0
+O000000469,41.57,Medium,Frequent payment failures,Monitor,0.0,573.68,1,0.0,0,0.5
+O000000396,41.57,Medium,"Payment failure depth, Frequent payment failures",Monitor,0.0,775.65,2,0.0,0,0.625
+O000000483,41.57,Medium,Frequent payment failures,Monitor,0.0,6422.24,1,0.0,0,0.3333333333333333
+O000004104,41.57,Medium,"High historical RTO, Late night activity",Monitor,2454.64,2454.64,0,1.0,0,0.0
+O000001367,41.57,Medium,"Shared device, High historical RTO",Monitor,0.0,321.3,0,0.5,1,0.0
+O000001354,41.57,Medium,"Payment failure depth, Frequent payment failures",Monitor,0.0,13724.44,7,0.0,0,0.7692307692307693
+O000004106,41.57,Medium,Frequent payment failures,Monitor,0.0,2515.7,1,0.0,0,0.5
+O000001274,41.57,Medium,"Shared device, High historical RTO",Monitor,0.0,12040.82,0,0.3333333333333333,1,0.0
+O000001194,41.57,Medium,"High historical RTO, Late night activity",Monitor,10953.66,10953.66,0,1.0,0,0.0
+O000000514,41.57,Medium,Payment failure depth,Monitor,0.0,8177.67,2,0.0,0,0.0
+O000000516,41.57,Medium,"High historical RTO, Frequent payment failures",Monitor,0.0,1194.28,0,0.5,0,0.3333333333333333
+O000001767,41.57,Medium,"High historical RTO, Late night activity",Monitor,3637.17,3637.17,0,1.0,0,0.0
+O000004012,41.57,Medium,"Shared device, High historical RTO",Monitor,0.0,8108.91,0,0.5,1,0.0
+O000002395,41.57,Medium,Frequent payment failures,Monitor,0.0,2999.74,1,0.0,0,0.3333333333333333
+O000002047,41.57,Medium,Frequent payment failures,Monitor,0.0,3049.14,1,0.0,0,0.5
+O000002177,41.57,Medium,"Payment failure depth, Frequent payment failures",Monitor,0.0,4017.96,2,0.0,0,0.4
+O000002229,41.57,Medium,"Payment failure depth, Frequent payment failures",Monitor,0.0,1207.15,2,0.0,0,0.6
+O000002237,41.57,Medium,"Shared device, High historical RTO",Monitor,0.0,525.52,0,0.5,1,0.0
+O000003544,41.57,Medium,"High historical RTO, Late night activity",Monitor,1627.42,1627.42,0,0.5,0,0.0
+O000000387,41.57,Medium,Payment failure depth,Monitor,0.0,7910.17,2,0.0,0,0.0
+O000003725,41.57,Medium,Frequent payment failures,Monitor,0.0,1707.61,1,0.0,0,0.3333333333333333
+O000000362,41.57,Medium,"High historical RTO, Frequent payment failures",Monitor,0.0,3183.21,0,0.3333333333333333,0,0.4
+O000002420,41.57,Medium,"Payment failure depth, Frequent payment failures",Monitor,0.0,8802.98,3,0.0,0,0.5714285714285714
+O000000141,41.57,Medium,Frequent payment failures,Monitor,0.0,3877.29,1,0.0,0,0.5
+O000004454,40.45,Medium,"Payment failure depth, Frequent payment failures, Late night activity",Monitor,0.0,2590.59,3,0.0,0,0.5
+O000004533,40.45,Medium,"Payment failure depth, Frequent payment failures, Late night activity",Monitor,0.0,537.99,6,0.0,0,0.8
+O000004513,40.45,Medium,"Payment failure depth, Frequent payment failures, Late night activity",Monitor,0.0,3092.3,2,0.0,0,0.6
+O000004404,40.45,Medium,"Payment failure depth, Frequent payment failures, Late night activity",Monitor,0.0,1636.83,2,0.0,0,0.5
+O000000146,40.45,Medium,Frequent payment failures,Monitor,0.0,8705.36,0,0.0,0,0.375
+O000004515,40.45,Medium,"Frequent payment failures, Late night activity",Monitor,0.0,11182.41,1,0.0,0,0.5
+O000002343,40.45,Medium,"Payment failure depth, Late night activity",Monitor,0.0,844.93,3,0.0,0,0.0
+O000002348,40.45,Medium,"Frequent payment failures, Late night activity",Monitor,0.0,7837.49,1,0.0,0,0.4
+O000003553,40.45,Medium,"Frequent payment failures, Late night activity",Monitor,0.0,1315.98,1,0.0,0,0.5
+O000002358,40.45,Medium,"Payment failure depth, Frequent payment failures, Late night activity",Monitor,0.0,16100.55,2,0.0,0,0.3333333333333333
+O000003546,40.45,Medium,"Payment failure depth, Frequent payment failures, Late night activity",Monitor,0.0,2671.53,5,0.0,0,0.8695652173913043
+O000002536,40.45,Medium,"Payment failure depth, Frequent payment failures, Late night activity",Monitor,1600.92,2231.38,2,0.0,0,0.4
+O000002531,40.45,Medium,"Payment failure depth, Frequent payment failures, Late night activity",Monitor,0.0,9373.62,2,0.0,0,0.5
+O000003462,40.45,Medium,"Payment failure depth, Frequent payment failures, Late night activity",Monitor,0.0,1724.05,2,0.0,0,0.4
+O000002470,40.45,Medium,"Frequent payment failures, Late night activity",Monitor,0.0,1518.91,1,0.0,0,0.3333333333333333
+O000002465,40.45,Medium,"Payment failure depth, Frequent payment failures, Late night activity",Monitor,0.0,4754.64,2,0.0,0,0.4
+O000002467,40.45,Medium,"Payment failure depth, Frequent payment failures, Late night activity",Monitor,0.0,399.13,2,0.0,0,0.75
+O000002485,40.45,Medium,Frequent payment failures,Monitor,0.0,4237.64,0,0.0,0,0.3333333333333333
+O000000305,40.45,Medium,"Frequent payment failures, Late night activity",Monitor,0.0,9240.8,1,0.0,0,0.3333333333333333
+O000002405,40.45,Medium,Risk model composite score trigger,Monitor,7012.27,8140.93,0,0.0,0,0.0
+O000002445,40.45,Medium,"Payment failure depth, Frequent payment failures, Late night activity",Monitor,0.0,741.32,5,0.0,0,0.8666666666666667
+O000002453,40.45,Medium,"Payment failure depth, Frequent payment failures, Late night activity",Monitor,0.0,519.33,2,0.0,0,0.7727272727272727
+O000002621,40.45,Medium,"Frequent payment failures, Late night activity",Monitor,0.0,9112.12,1,0.0,0,0.5
+O000002622,40.45,Medium,"Payment failure depth, Frequent payment failures, Late night activity",Monitor,0.0,342.15,5,0.0,0,0.7727272727272727
+O000002668,40.45,Medium,"Frequent payment failures, Late night activity",Monitor,0.0,930.29,1,0.0,0,0.5
+O000003385,40.45,Medium,"Frequent payment failures, Late night activity",Monitor,0.0,7453.9,1,0.0,0,0.5
+O000000255,40.45,Medium,"Frequent payment failures, Late night activity",Monitor,0.0,894.74,1,0.0,0,0.5
+O000002585,40.45,Medium,"Payment failure depth, Frequent payment failures, Late night activity",Monitor,0.0,3307.6,5,0.0,0,0.7916666666666666
+O000003411,40.45,Medium,"Frequent payment failures, Late night activity",Monitor,0.0,4462.95,1,0.0,0,0.5
+O000002911,40.45,Medium,"Payment failure depth, Frequent payment failures, Late night activity",Monitor,0.0,536.4,3,0.0,0,0.8695652173913043
+O000003212,40.45,Medium,"Payment failure depth, Frequent payment failures, Late night activity",Monitor,0.0,8269.81,2,0.0,0,0.5
+O000003190,40.45,Medium,"Frequent payment failures, Late night activity",Monitor,0.0,3054.81,1,0.0,0,0.6666666666666666
+O000003186,40.45,Medium,"Payment failure depth, Frequent payment failures, Late night activity",Monitor,0.0,4096.42,4,0.0,0,0.6666666666666666
+O000003173,40.45,Medium,"Frequent payment failures, Late night activity",Monitor,0.0,227.16,1,0.0,0,0.5
+O000003248,40.45,Medium,"Payment failure depth, Late night activity",Monitor,0.0,3227.62,2,0.0,0,0.0
+O000003245,40.45,Medium,"Frequent payment failures, Late night activity",Monitor,0.0,260.87,1,0.0,0,0.5
+O000003230,40.45,Medium,"Payment failure depth, Frequent payment failures, Late night activity",Monitor,0.0,11334.88,3,0.0,0,0.6666666666666666
+O000002719,40.45,Medium,"Payment failure depth, Frequent payment failures, Late night activity",Monitor,0.0,3938.57,2,0.0,0,0.4
+O000004514,40.45,Medium,"Payment failure depth, Frequent payment failures, Late night activity",Monitor,0.0,5584.44,2,0.0,0,0.5
+O000004471,40.45,Medium,"Frequent payment failures, Late night activity",Monitor,0.0,2173.38,1,0.0,0,0.5
+O000003061,40.45,Medium,"Frequent payment failures, Late night activity",Monitor,0.0,984.0,1,0.0,0,0.5
+O000000061,40.45,Medium,"Frequent payment failures, Late night activity",Monitor,0.0,9796.73,1,0.0,0,0.5
+O000002961,40.45,Medium,"Frequent payment failures, Late night activity",Monitor,0.0,1014.48,1,0.0,0,0.5
+O000002974,40.45,Medium,"Frequent payment failures, Late night activity",Monitor,0.0,3878.14,1,0.0,0,0.5
+O000002994,40.45,Medium,"Frequent payment failures, Late night activity",Monitor,0.0,472.1,1,0.0,0,0.6666666666666666
+O000002853,40.45,Medium,"Payment failure depth, Frequent payment failures, Late night activity",Monitor,0.0,519.33,4,0.0,0,0.7142857142857143
+O000002876,40.45,Medium,"Frequent payment failures, Late night activity",Monitor,0.0,3716.38,1,0.0,0,0.3333333333333333
+O000002889,40.45,Medium,Shared device,Monitor,828.27,828.27,0,0.2,1,0.0
+O000002949,40.45,Medium,"Frequent payment failures, Late night activity",Monitor,0.0,1327.11,1,0.0,0,0.5
+O000000217,40.45,Medium,"Payment failure depth, Frequent payment failures, Late night activity",Monitor,0.0,1181.84,2,0.0,0,0.7916666666666666
+O000002157,40.45,Medium,"Payment failure depth, Frequent payment failures, Late night activity",Monitor,0.0,559.15,2,0.0,0,0.5
+O000002016,40.45,Medium,"Payment failure depth, Frequent payment failures, Late night activity",Monitor,0.0,2206.1,2,0.0,0,0.5
+O000003792,40.45,Medium,Frequent payment failures,Monitor,2816.29,3302.23,1,0.0,0,0.6666666666666666
+O000003812,40.45,Medium,"Frequent payment failures, Late night activity",Monitor,0.0,534.61,1,0.0,0,0.5
+O000001911,40.45,Medium,Frequent payment failures,Monitor,2228.28,2352.15,1,0.0,0,0.42857142857142855
+O000001898,40.45,Medium,"Frequent payment failures, Late night activity",Monitor,0.0,12359.96,1,0.0,0,0.3333333333333333
+O000001887,40.45,Medium,Frequent payment failures,Monitor,902.7,1014.48,1,0.0,0,0.3333333333333333
+O000002052,40.45,Medium,"Frequent payment failures, Late night activity",Monitor,0.0,11669.94,1,0.0,0,0.3333333333333333
+O000002019,40.45,Medium,"Payment failure depth, Frequent payment failures, Late night activity",Monitor,0.0,211.74,2,0.0,0,0.5
+O000003790,40.45,Medium,"Payment failure depth, Frequent payment failures, Late night activity",Monitor,0.0,1540.92,3,0.0,0,0.42857142857142855
+O000000196,40.45,Medium,Frequent payment failures,Monitor,0.0,3330.72,0,0.0,0,0.4
+O000002254,40.45,Medium,"Payment failure depth, Frequent payment failures, Late night activity",Monitor,0.0,9287.59,2,0.25,0,0.42857142857142855
+O000000418,40.45,Medium,Risk model composite score trigger,Monitor,6689.09,6795.75,1,0.0,0,0.0
+O000002300,40.45,Medium,"Payment failure depth, Frequent payment failures, Late night activity",Monitor,0.0,1496.06,2,0.0,0,0.4
+O000002251,40.45,Medium,"Frequent payment failures, Late night activity",Monitor,0.0,3991.68,1,0.0,0,0.5
+O000002209,40.45,Medium,"Frequent payment failures, Late night activity",Monitor,0.0,800.0,1,0.0,0,0.5
+O000000215,40.45,Medium,"Payment failure depth, Late night activity",Monitor,0.0,6764.17,2,0.0,0,0.0
+O000000146,40.45,Medium,Frequent payment failures,Monitor,0.0,8705.36,0,0.0,0,0.375
+O000002397,40.45,Medium,"Frequent payment failures, Late night activity",Monitor,0.0,6278.6,1,0.0,0,0.3333333333333333
+O000002402,40.45,Medium,"Frequent payment failures, Late night activity",Monitor,0.0,917.59,1,0.0,0,0.3333333333333333
+O000001572,40.45,Medium,"Payment failure depth, Frequent payment failures, Late night activity",Monitor,0.0,412.75,2,0.0,0,0.5
+O000001759,40.45,Medium,"Payment failure depth, Late night activity",Monitor,0.0,7324.14,2,0.0,0,0.0
+O000001694,40.45,Medium,"Payment failure depth, Frequent payment failures, Late night activity",Monitor,0.0,12406.47,2,0.0,0,0.6
+O000001768,40.45,Medium,"Payment failure depth, Frequent payment failures, Late night activity",Monitor,0.0,2936.3,2,0.0,0,0.6666666666666666
+O000001641,40.45,Medium,"Frequent payment failures, Late night activity",Monitor,0.0,290.94,1,0.0,0,0.5
+O000001659,40.45,Medium,"Payment failure depth, Frequent payment failures, Late night activity",Monitor,0.0,411.55,5,0.0,0,0.7727272727272727
+O000001683,40.45,Medium,"Payment failure depth, Frequent payment failures, Late night activity",Monitor,0.0,9227.71,2,0.25,0,0.3333333333333333
+O000001669,40.45,Medium,Frequent payment failures,Monitor,3891.71,4838.84,1,0.0,0,0.3333333333333333
+O000004006,40.45,Medium,"Frequent payment failures, Late night activity",Monitor,0.0,13858.47,1,0.0,0,0.3333333333333333
+O000003991,40.45,Medium,"Frequent payment failures, Late night activity",Monitor,0.0,17099.91,1,0.0,0,0.5
+O000001993,40.45,Medium,"Payment failure depth, Late night activity",Monitor,0.0,1864.48,2,0.0,0,0.0
+O000003911,40.45,Medium,"Payment failure depth, Frequent payment failures, Late night activity",Monitor,0.0,8178.28,2,0.0,0,0.5
+O000001773,40.45,Medium,"Frequent payment failures, Late night activity",Monitor,0.0,1422.83,1,0.0,0,0.4
+O000001741,40.45,Medium,"Frequent payment failures, Late night activity",Monitor,0.0,2866.95,1,0.0,0,0.5
+O000001806,40.45,Medium,"Frequent payment failures, Late night activity",Monitor,0.0,1832.07,1,0.0,0,0.5
+O000003939,40.45,Medium,"Payment failure depth, Late night activity",Monitor,0.0,12672.1,2,0.0,0,0.0
+O000001996,40.45,Medium,"Payment failure depth, Frequent payment failures, Late night activity",Monitor,0.0,255.24,4,0.0,0,0.75
+O000001895,40.45,Medium,Shared device,Monitor,0.0,5366.65,0,0.2,1,0.0
+O000001916,40.45,Medium,Risk model composite score trigger,Monitor,1679.21,1693.66,0,0.0,0,0.0
+O000001987,40.45,Medium,"Payment failure depth, Frequent payment failures, Late night activity",Monitor,0.0,382.39,2,0.0,0,0.8571428571428571
+O000003878,40.45,Medium,"Frequent payment failures, Late night activity",Monitor,0.0,10626.62,1,0.0,0,0.5
+O000003898,40.45,Medium,"Frequent payment failures, Late night activity",Monitor,0.0,1886.3,1,0.0,0,0.5
+O000000431,40.45,Medium,Risk model composite score trigger,Monitor,4470.1,4470.1,1,0.0,0,0.0
+O000000475,40.45,Medium,"Shared device, Late night activity",Monitor,0.0,4365.5,1,0.14285714285714285,1,0.3
+O000001495,40.45,Medium,"Payment failure depth, Frequent payment failures, Late night activity",Monitor,0.0,6814.15,2,0.0,0,0.3333333333333333
+O000000466,40.45,Medium,"Frequent payment failures, Late night activity",Monitor,0.0,3196.66,1,0.0,0,0.42857142857142855
+O000000463,40.45,Medium,"Frequent payment failures, Late night activity",Monitor,0.0,11950.39,1,0.0,0,0.3333333333333333
+O000001535,40.45,Medium,"Payment failure depth, Frequent payment failures, Late night activity",Monitor,0.0,10631.99,2,0.0,0,0.375
+O000000400,40.45,Medium,Risk model composite score trigger,Monitor,4318.87,4493.17,1,0.0,0,0.0
+O000004096,40.45,Medium,"Payment failure depth, Late night activity",Monitor,0.0,1969.3,2,0.0,0,0.0
+O000004091,40.45,Medium,"Frequent payment failures, Late night activity",Monitor,0.0,8234.44,1,0.0,0,0.5
+O000001636,40.45,Medium,"Payment failure depth, Frequent payment failures, Late night activity",Monitor,0.0,5217.33,2,0.0,0,0.5
+O000001055,40.45,Medium,"Payment failure depth, Frequent payment failures, Late night activity",Monitor,0.0,2360.49,2,0.0,0,0.42857142857142855
+O000001281,40.45,Medium,"Payment failure depth, Frequent payment failures, Late night activity",Monitor,0.0,4780.84,3,0.0,0,0.6
+O000001267,40.45,Medium,"Payment failure depth, Late night activity",Monitor,0.0,564.93,2,0.0,0,0.0
+O000001216,40.45,Medium,"Frequent payment failures, Late night activity",Monitor,0.0,574.96,1,0.0,0,0.5
+O000004191,40.45,Medium,"Frequent payment failures, Late night activity",Monitor,0.0,5470.42,1,0.0,0,0.5
+O000001182,40.45,Medium,"Frequent payment failures, Late night activity",Monitor,9531.26,12578.6,1,0.0,0,0.5
+O000004118,40.45,Medium,"Frequent payment failures, Late night activity",Monitor,0.0,1729.38,1,0.0,0,0.5
+O000004173,40.45,Medium,"Payment failure depth, Frequent payment failures, Late night activity",Monitor,4601.29,5866.92,2,0.0,0,0.5
+O000001353,40.45,Medium,"Frequent payment failures, Late night activity",Monitor,0.0,2563.08,1,0.0,0,0.3333333333333333
+O000001391,40.45,Medium,"Payment failure depth, Frequent payment failures, Late night activity",Monitor,0.0,600.94,2,0.0,0,0.5
+O000004113,40.45,Medium,"Frequent payment failures, Late night activity",Monitor,4655.07,6599.71,1,0.0,0,0.5
+O000004247,40.45,Medium,Frequent payment failures,Monitor,4479.59,4954.99,0,0.0,0,0.6
+O000004220,40.45,Medium,Shared device,Monitor,0.0,675.36,0,0.0,1,0.0
+O000001076,40.45,Medium,"Frequent payment failures, Late night activity",Monitor,0.0,3770.38,1,0.0,0,0.42857142857142855
+O000001023,40.45,Medium,"Payment failure depth, Frequent payment failures, Late night activity",Monitor,0.0,1111.22,2,0.0,0,0.4
+O000001102,40.45,Medium,"Payment failure depth, Frequent payment failures, Late night activity",Monitor,0.0,929.62,2,0.0,0,0.5
+O000000795,40.45,Medium,"Frequent payment failures, Late night activity",Monitor,0.0,7412.79,1,0.0,0,0.3333333333333333
+O000000777,40.45,Medium,"Frequent payment failures, Late night activity",Monitor,0.0,6372.42,1,0.0,0,0.4
+O000000758,40.45,Medium,Risk model composite score trigger,Monitor,3036.14,3036.14,0,0.0,0,0.0
+O000000890,40.45,Medium,"Frequent payment failures, Late night activity",Monitor,0.0,457.27,1,0.0,0,0.3333333333333333
+O000000894,40.45,Medium,"Payment failure depth, Frequent payment failures, Late night activity",Monitor,0.0,235.09,3,0.0,0,0.5
+O000004325,40.45,Medium,"Frequent payment failures, Late night activity",Monitor,0.0,1653.8,1,0.0,0,0.5
+O000000840,40.45,Medium,"Frequent payment failures, Late night activity",Monitor,0.0,502.2,1,0.0,0,0.3333333333333333
+O000000817,40.45,Medium,"Frequent payment failures, Late night activity",Monitor,0.0,426.64,1,0.0,0,0.6
+O000000700,40.45,Medium,"Frequent payment failures, Late night activity",Monitor,0.0,6485.61,1,0.0,0,0.5714285714285714
+O000000614,40.45,Medium,"Frequent payment failures, Late night activity",Monitor,0.0,5456.2,1,0.0,0,0.5
+O000000618,40.45,Medium,"Frequent payment failures, Late night activity",Monitor,4130.06,5853.48,1,0.0,0,0.3333333333333333
+O000004625,40.45,Medium,"Frequent payment failures, Late night activity",Monitor,0.0,4865.69,1,0.0,0,0.6
+O000000030,40.45,Medium,"Frequent payment failures, Late night activity",Monitor,0.0,6268.78,1,0.0,0,0.5
+O000000101,40.45,Medium,"Frequent payment failures, Late night activity",Monitor,0.0,6394.78,1,0.0,0,0.5
+O000000006,40.45,Medium,"Frequent payment failures, Late night activity",Monitor,0.0,317.98,1,0.0,0,0.3333333333333333
+O000000014,40.45,Medium,"Frequent payment failures, Late night activity",Monitor,0.0,466.76,1,0.0,0,0.5
